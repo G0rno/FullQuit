@@ -1,0 +1,4 @@
+.build/
+FullQuit.app/
+.DS_Store
+.env*
